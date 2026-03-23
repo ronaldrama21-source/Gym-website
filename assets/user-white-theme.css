@@ -1,0 +1,742 @@
+/* USER DASHBOARD WHITE THEME - MAIN CONTENT ONLY */
+
+/* Force light gray backgrounds for main content only */
+html, body {
+    background: #f5f5f5 !important;
+    color: #212529 !important;
+}
+
+body * {
+    background-image: none !important;
+}
+
+.dashboard-shell {
+    background: #f5f5f5 !important;
+}
+
+/* KEEP SIDEBAR DARK - DO NOT CHANGE */
+.dashboard-sidebar {
+    /* Sidebar keeps its original dark styling */
+}
+
+.dashboard-main {
+    background: #f5f5f5 !important;
+    color: #212529 !important;
+    padding: 24px !important;
+}
+
+.admin-content {
+    max-width: 100% !important;
+    margin: 0 !important;
+}
+
+/* Remove all gradients from main content */
+.dashboard-main * {
+    background-image: none !important;
+}
+
+/* REMOVE TOP BAR WITH BUTTONS */
+.dashboard-main > .top-bar,
+.dashboard-main > div[style*="background: #4a5568"],
+.dashboard-main > div[style*="background: linear-gradient"],
+.dashboard-main > .header-bar {
+    display: none !important;
+}
+
+/* Force ALL text to be dark and readable in main content - ADJUSTED SIZES */
+.dashboard-main h1 {
+    color: #000000 !important;
+    font-weight: 700 !important;
+    font-size: 24px !important;
+}
+
+.dashboard-main h2 {
+    color: #000000 !important;
+    font-weight: 700 !important;
+    font-size: 18px !important;
+}
+
+.dashboard-main h3 {
+    color: #000000 !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+}
+
+.dashboard-main h4 {
+    color: #000000 !important;
+    font-weight: 700 !important;
+    font-size: 14px !important;
+}
+
+.dashboard-main p {
+    color: #000000 !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+}
+
+.dashboard-main span:not(.badge) {
+    color: #000000 !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+}
+
+.dashboard-main div:not(.badge) {
+    color: #000000 !important;
+}
+
+.dashboard-main td,
+.dashboard-main th {
+    color: #000000 !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+}
+
+.dashboard-main li {
+    color: #000000 !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+}
+
+.dashboard-main strong {
+    font-weight: 700 !important;
+    color: #000000 !important;
+    font-size: 13px !important;
+}
+
+.dashboard-main small {
+    font-size: 11px !important;
+    color: #374151 !important;
+    font-weight: 500 !important;
+}
+
+.dashboard-main label {
+    font-size: 12px !important;
+    color: #000000 !important;
+    font-weight: 700 !important;
+}
+
+.dashboard-main a:not(.btn) {
+    color: #3b82f6 !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+}
+
+/* Make placeholder text visible */
+.dashboard-main input::placeholder,
+.dashboard-main textarea::placeholder {
+    color: #6c757d !important;
+}
+
+/* Hero panel styling */
+.dashboard-main .admin-hero-panel,
+.dashboard-main .user-hero-panel {
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 12px !important;
+    padding: 32px !important;
+    margin-bottom: 32px !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.dashboard-main .admin-hero-panel::before,
+.dashboard-main .user-hero-panel::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.03) 0%, rgba(139, 92, 246, 0.03) 100%) !important;
+    pointer-events: none !important;
+}
+
+.dashboard-main .admin-hero-panel:hover,
+.dashboard-main .user-hero-panel:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+}
+
+.dashboard-main .eyebrow {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    color: #3b82f6 !important;
+    margin-bottom: 8px !important;
+    display: block !important;
+}
+
+.dashboard-main .muted {
+    font-size: 14px !important;
+    color: #6b7280 !important;
+    line-height: 1.6 !important;
+}
+
+/* Hero card with gradient */
+.dashboard-main .admin-hero-card,
+.dashboard-main .user-hero-card {
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), 0 2px 6px rgba(0, 0, 0, 0.1) !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+    padding: 24px !important;
+    border-radius: 12px !important;
+}
+
+.dashboard-main .admin-hero-card::before,
+.dashboard-main .user-hero-card::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.1) 0%, transparent 60%) !important;
+    pointer-events: none !important;
+}
+
+.dashboard-main .admin-hero-card *,
+.dashboard-main .user-hero-card * {
+    color: #ffffff !important;
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+.dashboard-main .admin-hero-card:hover,
+.dashboard-main .user-hero-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2), 0 4px 10px rgba(0, 0, 0, 0.15) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Stat cards */
+.dashboard-main .admin-stat-card,
+.dashboard-main .admin-stat-tile,
+.dashboard-main .user-stat-card,
+.dashboard-main .stat-card {
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    color: #000000 !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 12px !important;
+    padding: 24px !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+/* Gradient stat cards - primary colors */
+.dashboard-main .stat-gradient-blue {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.dashboard-main .stat-gradient-green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.dashboard-main .stat-gradient-orange {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.dashboard-main .stat-gradient-purple {
+    background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.dashboard-main .stat-gradient-pink {
+    background: linear-gradient(135deg, #ec4899 0%, #db2777 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.dashboard-main .stat-gradient-red {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.dashboard-main .stat-gradient-cyan {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.dashboard-main .stat-gradient-indigo {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+/* Gradient stat card text colors */
+.dashboard-main .stat-gradient-blue *,
+.dashboard-main .stat-gradient-green *,
+.dashboard-main .stat-gradient-orange *,
+.dashboard-main .stat-gradient-purple *,
+.dashboard-main .stat-gradient-pink *,
+.dashboard-main .stat-gradient-red *,
+.dashboard-main .stat-gradient-cyan *,
+.dashboard-main .stat-gradient-indigo * {
+    color: white !important;
+}
+
+.dashboard-main .admin-stat-card *,
+.dashboard-main .admin-stat-tile *,
+.dashboard-main .user-stat-card *,
+.dashboard-main .stat-card * {
+    color: #000000 !important;
+}
+
+.dashboard-main .admin-stat-title,
+.dashboard-main .user-stat-title {
+    color: #374151 !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+.dashboard-main .admin-stat-value,
+.dashboard-main .user-stat-value {
+    color: #000000 !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+}
+
+.dashboard-main .admin-stat-change,
+.dashboard-main .user-stat-change {
+    color: #374151 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+.dashboard-main .admin-stat-card::before,
+.dashboard-main .admin-stat-tile::before,
+.dashboard-main .user-stat-card::before,
+.dashboard-main .stat-card::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 4px !important;
+    height: 100% !important;
+    background: linear-gradient(180deg, #3b82f6, #2563eb) !important;
+}
+
+.dashboard-main .admin-stat-card:hover,
+.dashboard-main .admin-stat-tile:hover,
+.dashboard-main .user-stat-card:hover,
+.dashboard-main .stat-card:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+    transform: translateY(-4px) !important;
+}
+
+.dashboard-main .admin-stats-grid,
+.dashboard-main .user-stats-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important;
+    gap: 24px !important;
+    margin-bottom: 32px !important;
+}
+
+/* Panels */
+.dashboard-main .admin-panel,
+.dashboard-main .user-panel,
+.dashboard-main .panel {
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    margin-bottom: 24px !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+}
+
+.dashboard-main .admin-panel::before,
+.dashboard-main .user-panel::before,
+.dashboard-main .panel::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 3px !important;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899) !important;
+}
+
+.dashboard-main .admin-panel:hover,
+.dashboard-main .user-panel:hover,
+.dashboard-main .panel:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+    transform: translateY(-2px) !important;
+}
+
+.dashboard-main .admin-panel-header,
+.dashboard-main .user-panel-header {
+    padding: 24px !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.dashboard-main .admin-panel-header *,
+.dashboard-main .user-panel-header * {
+    color: #000000 !important;
+}
+
+.dashboard-main .admin-panel-title,
+.dashboard-main .user-panel-title {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    color: #000000 !important;
+    margin: 0 !important;
+}
+
+.dashboard-main .admin-panel-head,
+.dashboard-main .user-panel-head {
+    padding: 20px 24px !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    background: #f9fafb !important;
+}
+
+.dashboard-main .admin-panel-head h2,
+.dashboard-main .user-panel-head h2 {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    color: #000000 !important;
+    margin: 0 !important;
+}
+
+.dashboard-main .admin-panel-content,
+.dashboard-main .user-panel-content {
+    padding: 24px !important;
+}
+
+/* Buttons */
+.dashboard-main button, 
+.dashboard-main .btn {
+    background: #3b82f6 !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 10px 18px !important;
+    border-radius: 8px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4), 0 2px 6px rgba(59, 130, 246, 0.3) !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.dashboard-main button::before, 
+.dashboard-main .btn::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 0 !important;
+    height: 0 !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.3) !important;
+    transform: translate(-50%, -50%) !important;
+    transition: width 0.6s, height 0.6s !important;
+}
+
+.dashboard-main button:hover::before, 
+.dashboard-main .btn:hover::before {
+    width: 300px !important;
+    height: 300px !important;
+}
+
+.dashboard-main button:hover, 
+.dashboard-main .btn:hover {
+    background: #2563eb !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.5), 0 4px 10px rgba(59, 130, 246, 0.4) !important;
+}
+
+.dashboard-main .btn-secondary {
+    background: #f3f4f6 !important;
+    color: #374151 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15), 0 1px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.dashboard-main .btn-secondary:hover {
+    background: #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2), 0 3px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Tables */
+.dashboard-main table, 
+.dashboard-main .payment-table, 
+.dashboard-main .table-wrap,
+.dashboard-main .admin-table {
+    background: #ffffff !important;
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15), 0 3px 8px rgba(0, 0, 0, 0.1) !important;
+    border: 1px solid #e5e7eb !important;
+}
+
+.dashboard-main thead th {
+    background: linear-gradient(180deg, #f9fafb 0%, #f3f4f6 100%) !important;
+    color: #374151 !important;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    padding: 14px !important;
+    border-bottom: 2px solid #e5e7eb !important;
+    position: relative !important;
+}
+
+.dashboard-main thead th::after {
+    content: '' !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 2px !important;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6) !important;
+    opacity: 0 !important;
+    transition: opacity 0.3s ease !important;
+}
+
+.dashboard-main thead th:hover::after {
+    opacity: 1 !important;
+}
+
+.dashboard-main tbody td {
+    color: #212529 !important;
+    background: #ffffff !important;
+    padding: 14px !important;
+    border-bottom: 1px solid #f3f4f6 !important;
+    font-size: 14px !important;
+}
+
+.dashboard-main tbody tr:hover td {
+    background: linear-gradient(90deg, #f9fafb 0%, #ffffff 100%) !important;
+    transform: scale(1.01) !important;
+    transition: all 0.2s ease !important;
+}
+
+.dashboard-main tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+/* Forms */
+.dashboard-main input, 
+.dashboard-main textarea, 
+.dashboard-main select {
+    background: #ffffff !important;
+    color: #212529 !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 8px !important;
+    padding: 11px 14px !important;
+    font-size: 13px !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1), 0 1px 4px rgba(0, 0, 0, 0.06) !important;
+}
+
+.dashboard-main input:focus,
+.dashboard-main textarea:focus,
+.dashboard-main select:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15), 0 6px 12px rgba(0, 0, 0, 0.12) !important;
+    background: #ffffff !important;
+    outline: none !important;
+}
+
+/* Badges */
+.dashboard-main .badge {
+    padding: 5px 11px !important;
+    border-radius: 6px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    display: inline-block !important;
+}
+
+.dashboard-main .badge.pending,
+.dashboard-main .status-badge.status-pending {
+    background: #fef3c7 !important;
+    color: #92400e !important;
+}
+
+.dashboard-main .badge.active,
+.dashboard-main .badge.approved,
+.dashboard-main .badge.paid,
+.dashboard-main .status-badge.status-paid {
+    background: #d1fae5 !important;
+    color: #065f46 !important;
+}
+
+.dashboard-main .badge.inactive,
+.dashboard-main .badge.rejected,
+.dashboard-main .status-badge.status-failed {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+}
+
+/* Cards */
+.dashboard-main .card,
+.dashboard-main .box,
+.dashboard-main .widget {
+    background: #ffffff !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 12px !important;
+    transition: all 0.3s ease !important;
+    padding: 20px !important;
+    border: 1px solid #e5e7eb !important;
+}
+
+.dashboard-main .card:hover,
+.dashboard-main .box:hover,
+.dashboard-main .widget:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Alerts */
+.dashboard-main .alert {
+    padding: 14px 18px !important;
+    border-radius: 8px !important;
+    margin-bottom: 22px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1), 0 1px 4px rgba(0, 0, 0, 0.06) !important;
+}
+
+.dashboard-main .alert-success {
+    background: #d1fae5 !important;
+    color: #065f46 !important;
+    border: 1px solid #a7f3d0 !important;
+}
+
+.dashboard-main .alert-error {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+    border: 1px solid #fecaca !important;
+}
+
+/* Inline actions */
+.dashboard-main .inline-actions {
+    display: flex !important;
+    gap: 12px !important;
+    flex-wrap: wrap !important;
+}
+
+/* Empty state */
+.dashboard-main .empty-state {
+    text-align: center !important;
+    padding: 60px 40px !important;
+    color: #6b7280 !important;
+    font-size: 13px !important;
+    background: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.05) !important;
+    border-radius: 12px !important;
+}
+
+/* Overview items */
+.dashboard-main .overview-list {
+    display: grid !important;
+    gap: 12px !important;
+}
+
+.dashboard-main .overview-item {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 12px 16px !important;
+    background: #f9fafb !important;
+    border-radius: 8px !important;
+    border: 1px solid #e5e7eb !important;
+}
+
+.dashboard-main .overview-label {
+    color: #374151 !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+.dashboard-main .overview-item strong {
+    color: #000000 !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .dashboard-main {
+        padding: 24px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-main {
+        padding: 16px !important;
+    }
+    
+    .dashboard-main .admin-stats-grid,
+    .dashboard-main .user-stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 16px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-main .admin-stats-grid,
+    .dashboard-main .user-stats-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Ensure sidebar is never affected */
+.dashboard-sidebar,
+.dashboard-sidebar *,
+.admin-sidebar,
+.admin-sidebar * {
+    /* Sidebar styles remain unchanged - keeps original dark theme */
+}
+
+/* Sidebar scrolling fix */
+.dashboard-sidebar {
+    overflow-y: auto !important;
+    max-height: 100vh !important;
+    position: sticky !important;
+    top: 0 !important;
+}
+
+/* Custom scrollbar for sidebar */
+.dashboard-sidebar::-webkit-scrollbar {
+    width: 8px !important;
+}
+
+.dashboard-sidebar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.dashboard-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border-radius: 4px !important;
+}
+
+.dashboard-sidebar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}

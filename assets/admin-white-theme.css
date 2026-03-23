@@ -1,0 +1,1334 @@
+/* CRITICAL LAYOUT FIX - MUST BE FIRST */
+.dashboard-shell {
+    display: flex !important;
+    min-height: 100vh !important;
+    background: #f5f5f5 !important;
+}
+
+.dashboard-sidebar {
+    width: 300px !important;
+    flex-shrink: 0 !important;
+    overflow-y: auto !important;
+    max-height: 100vh !important;
+    position: sticky !important;
+    top: 0 !important;
+    /* Keep all original sidebar dark styling */
+}
+
+/* Custom scrollbar for sidebar */
+.dashboard-sidebar::-webkit-scrollbar {
+    width: 8px !important;
+}
+
+.dashboard-sidebar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.dashboard-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border-radius: 4px !important;
+}
+
+.dashboard-sidebar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+.dashboard-main {
+    flex: 1 !important;
+    background: #f5f5f5 !important;
+    color: #000000 !important;
+    padding: 24px !important;
+    min-height: 100vh !important;
+    overflow-x: auto !important;
+}
+
+/* FORCE LIGHT THEME FOR ADMIN - MAIN CONTENT ONLY */
+
+/* Force light gray backgrounds for main content only */
+html, body {
+    background: #f5f5f5 !important;
+    color: #212529 !important;
+}
+
+body * {
+    background-image: none !important;
+}
+
+.admin-content {
+    max-width: 100% !important;
+    margin: 0 !important;
+    background: transparent !important;
+    width: 100% !important;
+}
+
+/* Remove all gradients from main content */
+.dashboard-main * {
+    background-image: none !important;
+}
+
+/* Force ALL text to be dark and readable in main content with balanced sizes */
+.dashboard-main h1, 
+.dashboard-main h2, 
+.dashboard-main h3, 
+.dashboard-main h4, 
+.dashboard-main h5, 
+.dashboard-main h6 {
+    color: #000000 !important;
+    font-weight: 700 !important;
+}
+
+.dashboard-main h1 {
+    font-size: 32px !important;
+    color: #000000 !important;
+}
+
+.dashboard-main h2 {
+    font-size: 22px !important;
+    color: #000000 !important;
+}
+
+.dashboard-main h3 {
+    font-size: 19px !important;
+    color: #000000 !important;
+}
+
+.dashboard-main h4 {
+    font-size: 17px !important;
+    color: #000000 !important;
+}
+
+.dashboard-main p, 
+.dashboard-main span:not(.badge), 
+.dashboard-main div, 
+.dashboard-main td, 
+.dashboard-main th, 
+.dashboard-main li,
+.dashboard-main strong,
+.dashboard-main small,
+.dashboard-main a {
+    color: #000000 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+.dashboard-main p {
+    font-size: 15px !important;
+    color: #000000 !important;
+}
+
+.dashboard-main small {
+    font-size: 12px !important;
+    color: #000000 !important;
+}
+
+.dashboard-main label {
+    font-size: 13px !important;
+    color: #000000 !important;
+    font-weight: 600 !important;
+}
+
+/* Make labels darker */
+.dashboard-main label {
+    color: #212529 !important;
+    font-weight: 600 !important;
+}
+
+/* Make placeholder text visible */
+.dashboard-main input::placeholder,
+.dashboard-main textarea::placeholder {
+    color: #6c757d !important;
+}
+
+/* Stat cards with white background on light gray */
+.admin-stat-card, .admin-stat-tile {
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    color: #212529 !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 12px !important;
+    padding: 24px !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.admin-stat-card::before, .admin-stat-tile::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 4px !important;
+    height: 100% !important;
+    background: linear-gradient(180deg, #3b82f6, #2563eb) !important;
+}
+
+.admin-stat-card:hover, .admin-stat-tile:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+    transform: translateY(-4px) !important;
+}
+
+.admin-stat-card h3,
+.admin-stat-card span,
+.admin-stat-card div,
+.admin-stat-tile h3,
+.admin-stat-tile span,
+.admin-stat-tile div {
+    color: #212529 !important;
+}
+
+.admin-stats-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important;
+    gap: 24px !important;
+    margin-bottom: 32px !important;
+}
+
+.admin-panel {
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    margin-bottom: 24px !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+}
+
+.admin-panel::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 3px !important;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899) !important;
+}
+
+.admin-panel:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+    transform: translateY(-2px) !important;
+}
+
+.admin-panel h2,
+.admin-panel h3,
+.admin-panel p,
+.admin-panel span,
+.admin-panel div {
+    color: #212529 !important;
+}
+
+.admin-panel-header {
+    padding: 24px !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.admin-panel-title {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #111827 !important;
+    margin: 0 !important;
+}
+
+.admin-panel-content {
+    padding: 24px !important;
+}
+
+.admin-hero-panel {
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 12px !important;
+    padding: 32px !important;
+    margin-bottom: 32px !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    overflow: visible !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 32px !important;
+}
+
+.admin-hero-panel:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+}
+
+.admin-hero-panel > div:first-child {
+    flex: 1 !important;
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+.admin-hero-panel .admin-hero-card {
+    flex-shrink: 0 !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    padding: 20px 28px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4) !important;
+    min-width: 280px !important;
+    max-width: 320px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+}
+
+.admin-hero-panel .admin-hero-card span,
+.admin-hero-panel .admin-hero-card strong,
+.admin-hero-panel .admin-hero-card small {
+    color: #ffffff !important;
+    display: block !important;
+}
+
+.admin-hero-panel .admin-hero-card span {
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    opacity: 0.9 !important;
+}
+
+.admin-hero-panel .admin-hero-card strong {
+    font-size: 24px !important;
+    font-weight: 800 !important;
+    margin: 4px 0 !important;
+}
+
+.admin-hero-panel .admin-hero-card small {
+    font-size: 13px !important;
+    opacity: 0.85 !important;
+    line-height: 1.4 !important;
+}
+
+.admin-hero-panel h1 {
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    color: #000000 !important;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.2 !important;
+}
+
+.admin-hero-panel h2 {
+    color: #000000 !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+}
+
+.admin-hero-panel p,
+.admin-hero-panel span {
+    color: #000000 !important;
+}
+
+.admin-hero-panel .eyebrow {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    color: #3b82f6 !important;
+    margin: 0 0 8px 0 !important;
+    display: block !important;
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+.admin-hero-panel .muted {
+    font-size: 14px !important;
+    color: #374151 !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    font-weight: 500 !important;
+}
+
+/* Responsive: stack on mobile */
+@media (max-width: 768px) {
+    .admin-hero-panel {
+        flex-direction: column !important;
+    }
+    
+    .admin-hero-panel .admin-hero-card {
+        min-width: 100% !important;
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+}
+
+/* Make stat values very dark */
+.admin-stat-value {
+    font-size: 32px !important;
+    color: #111827 !important;
+    font-weight: 800 !important;
+    margin: 12px 0 !important;
+    line-height: 1 !important;
+}
+
+.admin-stat-title {
+    font-size: 12px !important;
+    color: #6b7280 !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin-bottom: 8px !important;
+}
+
+.admin-stat-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    margin-bottom: 12px !important;
+}
+
+.admin-stat-trend {
+    font-size: 24px !important;
+    opacity: 0.8 !important;
+}
+
+.admin-stat-change {
+    font-size: 14px !important;
+    color: #059669 !important;
+    font-weight: 500 !important;
+    margin-bottom: 8px !important;
+}
+
+.admin-stat-footer {
+    font-size: 13px !important;
+    color: #6b7280 !important;
+    margin-top: 12px !important;
+    padding-top: 12px !important;
+    border-top: 1px solid #f3f4f6 !important;
+}
+
+.admin-stat-icon {
+    background: #f3f4f6 !important;
+    color: #6b7280 !important;
+    width: 48px !important;
+    height: 48px !important;
+    border-radius: 10px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 24px !important;
+}
+
+/* Clean buttons in main content */
+.dashboard-main button, 
+.dashboard-main .btn {
+    background: #3b82f6 !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 10px 18px !important;
+    border-radius: 8px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4), 0 2px 6px rgba(59, 130, 246, 0.3) !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.dashboard-main button::before, 
+.dashboard-main .btn::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 0 !important;
+    height: 0 !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.3) !important;
+    transform: translate(-50%, -50%) !important;
+    transition: width 0.6s, height 0.6s !important;
+}
+
+.dashboard-main button:hover::before, 
+.dashboard-main .btn:hover::before {
+    width: 300px !important;
+    height: 300px !important;
+}
+
+.dashboard-main button:hover, 
+.dashboard-main .btn:hover {
+    background: #2563eb !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.5), 0 4px 10px rgba(59, 130, 246, 0.4) !important;
+}
+
+.dashboard-main .btn-secondary {
+    background: #f3f4f6 !important;
+    color: #374151 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15), 0 1px 4px rgba(0, 0, 0, 0.1) !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.dashboard-main .btn-secondary::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 0 !important;
+    height: 0 !important;
+    border-radius: 50% !important;
+    background: rgba(0, 0, 0, 0.05) !important;
+    transform: translate(-50%, -50%) !important;
+    transition: width 0.6s, height 0.6s !important;
+}
+
+.dashboard-main .btn-secondary:hover::before {
+    width: 300px !important;
+    height: 300px !important;
+}
+
+.dashboard-main .btn-secondary:hover {
+    background: #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2), 0 3px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+.dashboard-main .admin-panel-action {
+    padding: 7px 14px !important;
+    background: #f3f4f6 !important;
+    color: #374151 !important;
+    border-radius: 6px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+    display: inline-block !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+.dashboard-main .admin-panel-action:hover {
+    background: #e5e7eb !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18), 0 3px 6px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Tables with white background */
+.dashboard-main table, 
+.dashboard-main .payment-table, 
+.dashboard-main .table-wrap,
+.dashboard-main .admin-table {
+    background: #ffffff !important;
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15), 0 3px 8px rgba(0, 0, 0, 0.1) !important;
+    border: 1px solid #e5e7eb !important;
+}
+
+.dashboard-main thead th {
+    background: linear-gradient(180deg, #f9fafb 0%, #f3f4f6 100%) !important;
+    color: #374151 !important;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    padding: 14px !important;
+    border-bottom: 2px solid #e5e7eb !important;
+    position: relative !important;
+}
+
+.dashboard-main thead th::after {
+    content: '' !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 2px !important;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6) !important;
+    opacity: 0 !important;
+    transition: opacity 0.3s ease !important;
+}
+
+.dashboard-main thead th:hover::after {
+    opacity: 1 !important;
+}
+
+.dashboard-main tbody td {
+    color: #212529 !important;
+    background: #ffffff !important;
+    padding: 14px !important;
+    border-bottom: 1px solid #f3f4f6 !important;
+    font-size: 14px !important;
+}
+
+.dashboard-main tbody tr:hover td {
+    background: linear-gradient(90deg, #f9fafb 0%, #ffffff 100%) !important;
+    transform: scale(1.01) !important;
+    transition: all 0.2s ease !important;
+}
+
+.dashboard-main tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+.dashboard-main tbody td strong {
+    color: #111827 !important;
+    font-weight: 600 !important;
+}
+
+/* Forms in main content - white background */
+.dashboard-main input, 
+.dashboard-main textarea, 
+.dashboard-main select {
+    background: #ffffff !important;
+    color: #212529 !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 8px !important;
+    padding: 11px 14px !important;
+    font-size: 14px !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1), 0 1px 4px rgba(0, 0, 0, 0.06) !important;
+}
+
+.dashboard-main input:focus,
+.dashboard-main textarea:focus,
+.dashboard-main select:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15), 0 6px 12px rgba(0, 0, 0, 0.12) !important;
+    background: #ffffff !important;
+    outline: none !important;
+}
+
+.dashboard-main .auth-field label {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #374151 !important;
+    margin-bottom: 7px !important;
+    display: block !important;
+}
+
+/* Remove any remaining colors from main content */
+.dashboard-main .admin-content {
+    background: #f5f5f5 !important;
+}
+
+.dashboard-main .admin-content * {
+    color: #212529 !important;
+}
+
+/* Eyebrow text */
+.dashboard-main .eyebrow {
+    color: #6c757d !important;
+}
+
+/* Muted text should still be readable */
+.dashboard-main .muted {
+    color: #6c757d !important;
+}
+
+/* Panel titles */
+.dashboard-main .admin-panel-title {
+    color: #212529 !important;
+    font-weight: 600 !important;
+    font-size: 18px !important;
+}
+
+/* Make sure all card content is dark */
+.dashboard-main .card,
+.dashboard-main .admin-stat-card,
+.dashboard-main .admin-panel {
+    color: #212529 !important;
+    background: #ffffff !important;
+}
+
+.dashboard-main .card *,
+.dashboard-main .admin-stat-card *,
+.dashboard-main .admin-panel * {
+    color: #212529 !important;
+}
+
+/* Badges should keep their colors */
+.dashboard-main .badge {
+    padding: 5px 11px !important;
+    border-radius: 6px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    display: inline-block !important;
+}
+
+.dashboard-main .badge.pending,
+.dashboard-main .status-badge.status-pending {
+    background: #fef3c7 !important;
+    color: #92400e !important;
+}
+
+.dashboard-main .badge.active,
+.dashboard-main .badge.approved,
+.dashboard-main .badge.paid,
+.dashboard-main .status-badge.status-paid {
+    background: #d1fae5 !important;
+    color: #065f46 !important;
+}
+
+.dashboard-main .badge.inactive,
+.dashboard-main .badge.rejected,
+.dashboard-main .status-badge.status-failed {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+}
+
+.dashboard-main .status-badge.status-refunded {
+    background: #f3f4f6 !important;
+    color: #374151 !important;
+}
+
+
+/* Additional layout improvements */
+.dashboard-main .admin-panels-row {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)) !important;
+    gap: 24px !important;
+    margin-bottom: 32px !important;
+}
+
+.dashboard-main .admin-bottom-row {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)) !important;
+    gap: 24px !important;
+}
+
+.dashboard-main .inline-actions {
+    display: flex !important;
+    gap: 12px !important;
+    flex-wrap: wrap !important;
+}
+
+/* Activity items styling */
+.dashboard-main .admin-activity-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+    padding: 16px !important;
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 8px !important;
+    margin-bottom: 12px !important;
+    transition: all 0.2s ease !important;
+}
+
+.dashboard-main .admin-activity-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+    transform: translateX(4px) !important;
+}
+
+.dashboard-main .admin-activity-icon {
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 20px !important;
+    flex-shrink: 0 !important;
+}
+
+.dashboard-main .admin-activity-content {
+    flex: 1 !important;
+}
+
+.dashboard-main .admin-activity-title {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #111827 !important;
+    margin-bottom: 4px !important;
+}
+
+.dashboard-main .admin-activity-desc {
+    font-size: 13px !important;
+    color: #6b7280 !important;
+    margin-bottom: 4px !important;
+}
+
+.dashboard-main .admin-activity-time {
+    font-size: 12px !important;
+    color: #9ca3af !important;
+}
+
+/* Chart placeholder styling */
+.dashboard-main .admin-chart-placeholder {
+    padding: 60px 40px !important;
+    background: #f9fafb !important;
+    border: 2px dashed #d1d5db !important;
+    border-radius: 8px !important;
+    text-align: center !important;
+}
+
+.dashboard-main .admin-chart-legend {
+    display: flex !important;
+    gap: 24px !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+}
+
+.dashboard-main .admin-legend-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    font-size: 13px !important;
+    color: #6b7280 !important;
+}
+
+.dashboard-main .admin-legend-color {
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 3px !important;
+}
+
+/* Empty state styling */
+.dashboard-main .empty-state {
+    text-align: center !important;
+    padding: 60px 40px !important;
+    color: #6b7280 !important;
+    font-size: 15px !important;
+}
+
+/* Alert styling */
+.dashboard-main .alert {
+    padding: 14px 18px !important;
+    border-radius: 8px !important;
+    margin-bottom: 22px !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+.dashboard-main .alert-success {
+    background: #d1fae5 !important;
+    color: #065f46 !important;
+    border: 1px solid #a7f3d0 !important;
+}
+
+.dashboard-main .alert-error {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+    border: 1px solid #fecaca !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .dashboard-main {
+        padding: 24px !important;
+    }
+    
+    .dashboard-main .admin-panels-row,
+    .dashboard-main .admin-bottom-row {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-main {
+        padding: 16px !important;
+    }
+    
+    .admin-stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 16px !important;
+    }
+    
+    .admin-stat-card, .admin-stat-tile {
+        padding: 16px !important;
+    }
+    
+    .admin-stat-value {
+        font-size: 28px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-stats-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+
+/* Additional shadow enhancements for all admin content */
+
+/* Activity items styling */
+.dashboard-main .admin-activity-item {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+    transition: all 0.2s ease !important;
+}
+
+.dashboard-main .admin-activity-item:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15), 0 3px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Chart placeholder styling */
+.dashboard-main .admin-chart-placeholder {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06) inset !important;
+}
+
+/* Alert styling with shadows */
+.dashboard-main .alert {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1), 0 1px 4px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Status badges with subtle shadows */
+.dashboard-main .badge,
+.dashboard-main .status-badge {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Ensure sidebar is never affected */
+.dashboard-sidebar,
+.dashboard-sidebar *,
+.admin-sidebar,
+.admin-sidebar * {
+    /* Sidebar styles remain unchanged */
+}
+
+/* Main content wrapper shadow */
+.dashboard-main .admin-content {
+    /* Content wrapper - no shadow needed as children have shadows */
+}
+
+/* Panel rows with proper spacing */
+.dashboard-main .admin-panels-row,
+.dashboard-main .admin-bottom-row {
+    /* Grid containers - no shadow needed */
+}
+
+/* Stat grid enhancements */
+.dashboard-main .admin-stats-grid {
+    /* Grid container - no shadow needed */
+}
+
+/* Hero card with gradient background and shadow */
+.dashboard-main .admin-hero-card {
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), 0 2px 6px rgba(0, 0, 0, 0.1) !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+    padding: 24px !important;
+    border-radius: 12px !important;
+}
+
+.dashboard-main .admin-hero-card::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.1) 0%, transparent 60%) !important;
+    pointer-events: none !important;
+}
+
+.dashboard-main .admin-hero-card * {
+    color: #ffffff !important;
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+.dashboard-main .admin-hero-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2), 0 4px 10px rgba(0, 0, 0, 0.15) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Dropdown and select menus */
+.dashboard-main select option {
+    background: #ffffff !important;
+    color: #212529 !important;
+}
+
+/* Modal and overlay shadows (if any) */
+.dashboard-main .modal,
+.dashboard-main .overlay {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Card groups */
+.dashboard-main .card-group,
+.dashboard-main .stat-group {
+    /* Group containers - no shadow needed */
+}
+
+/* Ensure all white cards have consistent shadows */
+.dashboard-main .card,
+.dashboard-main .panel,
+.dashboard-main .box,
+.dashboard-main .widget {
+    background: #ffffff !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 12px !important;
+    transition: all 0.3s ease !important;
+}
+
+.dashboard-main .card:hover,
+.dashboard-main .panel:hover,
+.dashboard-main .box:hover,
+.dashboard-main .widget:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Inline actions and button groups */
+.dashboard-main .inline-actions button,
+.dashboard-main .button-group button {
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3), 0 1px 4px rgba(59, 130, 246, 0.2) !important;
+}
+
+.dashboard-main .inline-actions button:hover,
+.dashboard-main .button-group button:hover {
+    box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4), 0 3px 8px rgba(59, 130, 246, 0.3) !important;
+}
+
+/* Empty states */
+.dashboard-main .empty-state {
+    background: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.05) !important;
+    border-radius: 12px !important;
+    padding: 40px !important;
+}
+
+/* Loading states */
+.dashboard-main .loading,
+.dashboard-main .skeleton {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Tooltips and popovers */
+.dashboard-main .tooltip,
+.dashboard-main .popover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2), 0 4px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Pagination */
+.dashboard-main .pagination button,
+.dashboard-main .pagination a {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+.dashboard-main .pagination button:hover,
+.dashboard-main .pagination a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Tabs */
+.dashboard-main .tabs,
+.dashboard-main .tab-list {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Breadcrumbs */
+.dashboard-main .breadcrumb {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Search boxes */
+.dashboard-main .search-box,
+.dashboard-main .search-input {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+.dashboard-main .search-box:focus,
+.dashboard-main .search-input:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15), 0 4px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+
+/* Manage Users page specific styling */
+.dashboard-main .topbar {
+    background: #ffffff !important;
+    padding: 32px !important;
+    border-radius: 12px !important;
+    margin-bottom: 24px !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+}
+
+.dashboard-main .topbar > div {
+    flex: 1 !important;
+}
+
+.dashboard-main .topbar h1 {
+    color: #111827 !important;
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    margin: 0 0 8px 0 !important;
+}
+
+.dashboard-main .topbar .subtitle {
+    color: #6b7280 !important;
+    font-size: 15px !important;
+    margin: 0 !important;
+    line-height: 1.5 !important;
+}
+
+.dashboard-main .topbar .btn {
+    flex-shrink: 0 !important;
+    margin-left: 24px !important;
+}
+
+.dashboard-main .privacy-note {
+    background: #fef3c7 !important;
+    border: 1px solid #fbbf24 !important;
+    color: #92400e !important;
+    padding: 16px 20px !important;
+    border-radius: 8px !important;
+    margin-bottom: 24px !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    box-shadow: 0 2px 6px rgba(251, 191, 36, 0.2) !important;
+}
+
+.dashboard-main .stats {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
+    gap: 20px !important;
+    margin-bottom: 24px !important;
+}
+
+.dashboard-main .stats .card {
+    background: #ffffff !important;
+    padding: 24px !important;
+    border-radius: 12px !important;
+    border: 1px solid #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    transition: all 0.3s ease !important;
+    text-align: center !important;
+}
+
+.dashboard-main .stats .card:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.16) !important;
+    transform: translateY(-4px) !important;
+}
+
+.dashboard-main .stats .card .label {
+    color: #6b7280 !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin-bottom: 12px !important;
+    display: block !important;
+}
+
+.dashboard-main .stats .card .value {
+    color: #111827 !important;
+    font-size: 36px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+}
+
+.dashboard-main .filters {
+    background: #ffffff !important;
+    padding: 24px !important;
+    border-radius: 12px !important;
+    border: 1px solid #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    margin-bottom: 24px !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr auto auto !important;
+    gap: 16px !important;
+    align-items: end !important;
+}
+
+.dashboard-main .filters .field {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.dashboard-main .filters .field label {
+    color: #374151 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    margin-bottom: 8px !important;
+    display: block !important;
+}
+
+.dashboard-main .table-wrap {
+    background: #ffffff !important;
+    border-radius: 12px !important;
+    border: 1px solid #e5e7eb !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+    overflow: hidden !important;
+}
+
+.dashboard-main .page {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .dashboard-main {
+        padding: 24px !important;
+    }
+    
+    .dashboard-main .filters {
+        grid-template-columns: 1fr 1fr !important;
+    }
+    
+    .dashboard-main .filters .btn {
+        grid-column: span 2 !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-main {
+        padding: 16px !important;
+    }
+    
+    .dashboard-main .topbar {
+        flex-direction: column !important;
+        align-items: stretch !important;
+    }
+    
+    .dashboard-main .topbar .btn {
+        margin-left: 0 !important;
+        margin-top: 16px !important;
+        width: 100% !important;
+    }
+    
+    .dashboard-main .stats {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+    
+    .dashboard-main .filters {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-main .stats {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* User action buttons in table */
+.dashboard-main table .btn-sm {
+    padding: 6px 12px !important;
+    font-size: 12px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.dashboard-main table .btn-sm:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Modal styling */
+.dashboard-main .modal {
+    background: #ffffff !important;
+    border-radius: 12px !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+    padding: 32px !important;
+}
+
+.dashboard-main .modal-overlay {
+    background: rgba(0, 0, 0, 0.5) !important;
+    backdrop-filter: blur(4px) !important;
+}
+
+.dashboard-main .modal h2 {
+    color: #111827 !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    margin-bottom: 20px !important;
+}
+
+.dashboard-main .modal .field {
+    margin-bottom: 16px !important;
+}
+
+.dashboard-main .modal .field label {
+    color: #374151 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    margin-bottom: 8px !important;
+    display: block !important;
+}
+
+.dashboard-main .modal .modal-actions {
+    display: flex !important;
+    gap: 12px !important;
+    justify-content: flex-end !important;
+    margin-top: 24px !important;
+}
+
+
+/* AGGRESSIVE SPACING FIX - Remove all extra margins and padding */
+.dashboard-shell {
+    display: flex !important;
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 100vh !important;
+}
+
+.dashboard-sidebar {
+    flex-shrink: 0 !important;
+    width: 260px !important;
+    position: sticky !important;
+    top: 0 !important;
+    height: 100vh !important;
+    overflow-y: auto !important;
+}
+
+.dashboard-main {
+    flex: 1 !important;
+    min-width: 0 !important;
+    padding: 24px !important;
+    margin: 0 !important;
+    overflow-x: hidden !important;
+}
+
+.dashboard-main .page {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.dashboard-main .admin-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Remove any container padding/margins */
+.dashboard-main > * {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* Ensure topbar fills width */
+.dashboard-main .topbar {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* Ensure all cards fill width */
+.dashboard-main .stats,
+.dashboard-main .filters,
+.dashboard-main .table-wrap,
+.dashboard-main .privacy-note {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* Fix stat cards grid */
+.dashboard-main .admin-stats-grid {
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Fix panels */
+.dashboard-main .admin-panels-row,
+.dashboard-main .admin-bottom-row {
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
