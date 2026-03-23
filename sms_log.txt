@@ -1,0 +1,1 @@
+{"timestamp":"2026-03-22 12:45:44","phone":"09755760281","message":"Hello Ronald! Your GymSecure login OTP code is: 817602. Valid for 10 minutes. Do not share this code.","service":"mock"}
